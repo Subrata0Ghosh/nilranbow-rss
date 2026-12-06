@@ -8,8 +8,22 @@
     <link>https://nilranbow.blogspot.com/</link>
     <description>Daily deep dives into the future of artificial intelligence, creative technology, and practical tools.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 05 Dec 2026 23:38:20 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 04:54:01 +0000</lastBuildDate>
     <atom:link href="https://nilranbow.blogspot.com/feeds/posts/default?alt=rss" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Dynamic Web Scraping Evolution: How Python Playwright Overcomes React and Vue Hydration Failures</title>
+      <link>https://nilranbow.blogspot.com/2026/12/dynamic-web-scraping-evolution-how.html</link>
+      <guid isPermaLink="true">https://nilranbow.blogspot.com/2026/12/dynamic-web-scraping-evolution-how.html</guid>
+      <pubDate>Sat, 05 Dec 2026 19:30:00 +0000</pubDate>
+      <description><![CDATA[<p><img src="https://subrata0ghosh.github.io/nilranbow-rss/images/topic_131_hero.png" alt="Dynamic Web Scraping Evolution: How Python Playwright Overcomes React and Vue Hydration Failures" /></p><p>Special Report: In-depth investigation &amp; verified case study Your scraper returns HTTP 200 OK. You save the output, open the file, and search for the target data. It isn't there. Instead, you find a single line of unrendered code: &lt;div id=&quot;root&quot;&gt;&lt;/div&gt; No product catalog. No financial tables. No user metrics. For data e...</p>]]></description>
+      <content:encoded><![CDATA[<p><img src="https://subrata0ghosh.github.io/nilranbow-rss/images/topic_131_hero.png" alt="Dynamic Web Scraping Evolution: How Python Playwright Overcomes React and Vue Hydration Failures" /></p><p>Special Report: In-depth investigation &amp; verified case study Your scraper returns HTTP 200 OK. You save the output, open the file, and search for the target data. It isn't there. Instead, you find a single line of unrendered code: &lt;div id=&quot;root&quot;&gt;&lt;/div&gt; No product catalog. No financial tables. No user metrics. For data e...</p>]]></content:encoded>
+      <enclosure url="https://subrata0ghosh.github.io/nilranbow-rss/images/topic_131_hero.png" type="image/png" length="150000" />
+      <media:content url="https://subrata0ghosh.github.io/nilranbow-rss/images/topic_131_hero.png" medium="image" type="image/png" width="1280" height="720">
+        <media:title>Dynamic Web Scraping Evolution: How Python Playwright Overcomes React and Vue Hydration Failures</media:title>
+        <media:description>Special Report: In-depth investigation &amp;amp; verified case study Your scraper returns HTTP 200 OK. You save the output, open the file, and search for the target data. It isn't there. Instead, you find a single line of unrendered code: &amp;lt;div id=&amp;quot;root&amp;quot;&amp;gt;&amp;lt;/div&amp;gt; No product catalog. No financial tables. No user metrics. For data e...</media:description>
+      </media:content>
+      <media:thumbnail url="https://subrata0ghosh.github.io/nilranbow-rss/images/topic_131_hero.png" width="1280" height="720" />
+    </item>
     <item>
       <title>How to Fix 'Your Connection Is Not Private' (NET::ERR_CERT_COMMON_NAME_INVALID) in Chrome</title>
       <link>https://nilranbow.blogspot.com/2026/12/how-to-fix-your-connection-is-not.html</link>
@@ -1031,20 +1045,6 @@
         <media:description>Special Report: In-depth investigation &amp;amp; verified case study The phone rings. A customer service representative answers within two seconds. The voice on the line is warm, empathetic, and occasionally pauses to catch its breath. It chuckles quietly when you make a dry joke about your cable bill. When you talk over it to correct a account numb...</media:description>
       </media:content>
       <media:thumbnail url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgjmGCbVXjOfabe1YG7z-pUjS2XF-VfblTQ5rNz5A0xioLIjsSQTW8N6zeT2tn7l7Qp88iB-QzTVC0UmyzWh5sz4Tcy8Bh-3T3HG16U8gJD57bEmmIsGFEch7px_hoezNeleS0stgCJKh2iavB1I3YfAVPg_Dpl67ZPxdzKtfRPJ9DM0xQ/s1600/image.png" width="1280" height="720" />
-    </item>
-    <item>
-      <title>The Open-Source Wealth Loophole: How DIY AI Agents Are Automating Tax Loss Harvesting and Robo-Arbitrage</title>
-      <link>https://nilranbow.blogspot.com/2026/11/the-open-source-wealth-loophole-how-diy.html</link>
-      <guid isPermaLink="true">https://nilranbow.blogspot.com/2026/11/the-open-source-wealth-loophole-how-diy.html</guid>
-      <pubDate>Sun, 01 Nov 2026 22:00:00 +0000</pubDate>
-      <description><![CDATA[<p><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiZ5SwLYB0c2vayunhxdwgwIXwIqdmrJ_qa0Cr_n-t_xL6EAaXMj7PWUCrehiB6k7VY7_yDU3DvTPJvzoQaBmYSmoDset93c5w378VoQKFocO0ytHsGtKwQAUvwpyP5YyTfJqHJdPJnfNkeMRAhX6iDSJAqg0sE_JWZpSaJvE8GRS8wOgA/s1600/image.png" alt="The Open-Source Wealth Loophole: How DIY AI Agents Are Automating Tax Loss Harvesting and Robo-Arbitrage" /></p><p>Special Report: In-depth investigation &amp; verified case study A retail investor in Austin, Texas, reduced his annual capital gains tax liability by $14,200 last quarter. He did not hire a private wealth manager. He did not pay a 0.25% asset-under-management fee to a commercial robo-advisor. He did not manually review spreadsheets at year-end....</p>]]></description>
-      <content:encoded><![CDATA[<p><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiZ5SwLYB0c2vayunhxdwgwIXwIqdmrJ_qa0Cr_n-t_xL6EAaXMj7PWUCrehiB6k7VY7_yDU3DvTPJvzoQaBmYSmoDset93c5w378VoQKFocO0ytHsGtKwQAUvwpyP5YyTfJqHJdPJnfNkeMRAhX6iDSJAqg0sE_JWZpSaJvE8GRS8wOgA/s1600/image.png" alt="The Open-Source Wealth Loophole: How DIY AI Agents Are Automating Tax Loss Harvesting and Robo-Arbitrage" /></p><p>Special Report: In-depth investigation &amp; verified case study A retail investor in Austin, Texas, reduced his annual capital gains tax liability by $14,200 last quarter. He did not hire a private wealth manager. He did not pay a 0.25% asset-under-management fee to a commercial robo-advisor. He did not manually review spreadsheets at year-end....</p>]]></content:encoded>
-      <enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiZ5SwLYB0c2vayunhxdwgwIXwIqdmrJ_qa0Cr_n-t_xL6EAaXMj7PWUCrehiB6k7VY7_yDU3DvTPJvzoQaBmYSmoDset93c5w378VoQKFocO0ytHsGtKwQAUvwpyP5YyTfJqHJdPJnfNkeMRAhX6iDSJAqg0sE_JWZpSaJvE8GRS8wOgA/s1600/image.png" type="image/png" length="150000" />
-      <media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiZ5SwLYB0c2vayunhxdwgwIXwIqdmrJ_qa0Cr_n-t_xL6EAaXMj7PWUCrehiB6k7VY7_yDU3DvTPJvzoQaBmYSmoDset93c5w378VoQKFocO0ytHsGtKwQAUvwpyP5YyTfJqHJdPJnfNkeMRAhX6iDSJAqg0sE_JWZpSaJvE8GRS8wOgA/s1600/image.png" medium="image" type="image/png" width="1280" height="720">
-        <media:title>The Open-Source Wealth Loophole: How DIY AI Agents Are Automating Tax Loss Harvesting and Robo-Arbitrage</media:title>
-        <media:description>Special Report: In-depth investigation &amp;amp; verified case study A retail investor in Austin, Texas, reduced his annual capital gains tax liability by $14,200 last quarter. He did not hire a private wealth manager. He did not pay a 0.25% asset-under-management fee to a commercial robo-advisor. He did not manually review spreadsheets at year-end....</media:description>
-      </media:content>
-      <media:thumbnail url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiZ5SwLYB0c2vayunhxdwgwIXwIqdmrJ_qa0Cr_n-t_xL6EAaXMj7PWUCrehiB6k7VY7_yDU3DvTPJvzoQaBmYSmoDset93c5w378VoQKFocO0ytHsGtKwQAUvwpyP5YyTfJqHJdPJnfNkeMRAhX6iDSJAqg0sE_JWZpSaJvE8GRS8wOgA/s1600/image.png" width="1280" height="720" />
     </item>
   </channel>
 </rss>
