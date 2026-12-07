@@ -8,8 +8,22 @@
     <link>https://nilranbow.blogspot.com/</link>
     <description>Daily deep dives into the future of artificial intelligence, creative technology, and practical tools.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 06 Dec 2026 23:45:05 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 05:15:38 +0000</lastBuildDate>
     <atom:link href="https://nilranbow.blogspot.com/feeds/posts/default?alt=rss" rel="self" type="application/rss+xml" />
+    <item>
+      <title>How to Build a Custom Telegram Bot with Python in 30 Lines of Code (Free Cloud Hosting Guide)</title>
+      <link>https://nilranbow.blogspot.com/2026/12/how-to-build-custom-telegram-bot-with.html</link>
+      <guid isPermaLink="true">https://nilranbow.blogspot.com/2026/12/how-to-build-custom-telegram-bot-with.html</guid>
+      <pubDate>Sun, 06 Dec 2026 19:30:00 +0000</pubDate>
+      <description><![CDATA[<p><img src="https://subrata0ghosh.github.io/nilranbow-rss/images/topic_132_hero.png" alt="How to Build a Custom Telegram Bot with Python in 30 Lines of Code (Free Cloud Hosting Guide)" /></p><p>Special Report: In-depth investigation &amp; verified case study Micro-automation no longer requires enterprise infrastructure or dedicated server fleets. Using lightweight asynchronous Python frameworks and modern zero-cost cloud PaaS (Platform-as-a-Service) offerings, developers can deploy custom, 24/7 event-driven Telegram bots in under 15 mi...</p>]]></description>
+      <content:encoded><![CDATA[<p><img src="https://subrata0ghosh.github.io/nilranbow-rss/images/topic_132_hero.png" alt="How to Build a Custom Telegram Bot with Python in 30 Lines of Code (Free Cloud Hosting Guide)" /></p><p>Special Report: In-depth investigation &amp; verified case study Micro-automation no longer requires enterprise infrastructure or dedicated server fleets. Using lightweight asynchronous Python frameworks and modern zero-cost cloud PaaS (Platform-as-a-Service) offerings, developers can deploy custom, 24/7 event-driven Telegram bots in under 15 mi...</p>]]></content:encoded>
+      <enclosure url="https://subrata0ghosh.github.io/nilranbow-rss/images/topic_132_hero.png" type="image/png" length="150000" />
+      <media:content url="https://subrata0ghosh.github.io/nilranbow-rss/images/topic_132_hero.png" medium="image" type="image/png" width="1280" height="720">
+        <media:title>How to Build a Custom Telegram Bot with Python in 30 Lines of Code (Free Cloud Hosting Guide)</media:title>
+        <media:description>Special Report: In-depth investigation &amp;amp; verified case study Micro-automation no longer requires enterprise infrastructure or dedicated server fleets. Using lightweight asynchronous Python frameworks and modern zero-cost cloud PaaS (Platform-as-a-Service) offerings, developers can deploy custom, 24/7 event-driven Telegram bots in under 15 mi...</media:description>
+      </media:content>
+      <media:thumbnail url="https://subrata0ghosh.github.io/nilranbow-rss/images/topic_132_hero.png" width="1280" height="720" />
+    </item>
     <item>
       <title>Dynamic Web Scraping Evolution: How Python Playwright Overcomes React and Vue Hydration Failures</title>
       <link>https://nilranbow.blogspot.com/2026/12/dynamic-web-scraping-evolution-how.html</link>
