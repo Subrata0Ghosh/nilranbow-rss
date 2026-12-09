@@ -8,8 +8,22 @@
     <link>https://nilranbow.blogspot.com/</link>
     <description>Daily deep dives into the future of artificial intelligence, creative technology, and practical tools.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 09 Dec 2026 03:04:03 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 19:42:55 +0000</lastBuildDate>
     <atom:link href="https://nilranbow.blogspot.com/feeds/posts/default?alt=rss" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Beat Dynamic Pricing: Build a Real-Time Automated Python Price Tracker with Email Alerts</title>
+      <link>https://nilranbow.blogspot.com/2026/12/beat-dynamic-pricing-build-real-time.html</link>
+      <guid isPermaLink="true">https://nilranbow.blogspot.com/2026/12/beat-dynamic-pricing-build-real-time.html</guid>
+      <pubDate>Tue, 08 Dec 2026 19:30:00 +0000</pubDate>
+      <description><![CDATA[<p><img src="https://subrata0ghosh.github.io/nilranbow-rss/images/topic_134_hero.png" alt="Beat Dynamic Pricing: Build a Real-Time Automated Python Price Tracker with Email Alerts" /></p><p>Special Report: In-depth investigation &amp; verified case study Prices change in milliseconds. Algorithmic dynamic pricing tracks your online behavior. Retailers adjust prices dynamically based on demand, inventory levels, browsing history, and device telemetry. Manually refreshing product pages for hardware restocks or tech discounts is ineffi...</p>]]></description>
+      <content:encoded><![CDATA[<p><img src="https://subrata0ghosh.github.io/nilranbow-rss/images/topic_134_hero.png" alt="Beat Dynamic Pricing: Build a Real-Time Automated Python Price Tracker with Email Alerts" /></p><p>Special Report: In-depth investigation &amp; verified case study Prices change in milliseconds. Algorithmic dynamic pricing tracks your online behavior. Retailers adjust prices dynamically based on demand, inventory levels, browsing history, and device telemetry. Manually refreshing product pages for hardware restocks or tech discounts is ineffi...</p>]]></content:encoded>
+      <enclosure url="https://subrata0ghosh.github.io/nilranbow-rss/images/topic_134_hero.png" type="image/png" length="150000" />
+      <media:content url="https://subrata0ghosh.github.io/nilranbow-rss/images/topic_134_hero.png" medium="image" type="image/png" width="1280" height="720">
+        <media:title>Beat Dynamic Pricing: Build a Real-Time Automated Python Price Tracker with Email Alerts</media:title>
+        <media:description>Special Report: In-depth investigation &amp;amp; verified case study Prices change in milliseconds. Algorithmic dynamic pricing tracks your online behavior. Retailers adjust prices dynamically based on demand, inventory levels, browsing history, and device telemetry. Manually refreshing product pages for hardware restocks or tech discounts is ineffi...</media:description>
+      </media:content>
+      <media:thumbnail url="https://subrata0ghosh.github.io/nilranbow-rss/images/topic_134_hero.png" width="1280" height="720" />
+    </item>
     <item>
       <title>The Hidden Productivity Drain: How Manual Excel Reporting Costs Billions, And Python Offers the 4-Second Escape</title>
       <link>https://nilranbow.blogspot.com/2026/12/the-hidden-productivity-drain-how.html</link>
@@ -1031,20 +1045,6 @@
         <media:description>Special Report: In-depth investigation &amp;amp; verified case study Meta Title: Junior Developer Hiring Collapse: The AI Coding Crisis Meta Description: Tech companies are slashing junior developer roles as AI coding assistants make senior engineers 3x more productive. Discover the industry impact and solutions. URL Slug: junior-developer-hiring-co...</media:description>
       </media:content>
       <media:thumbnail url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiZ5SwLYB0c2vayunhxdwgwIXwIqdmrJ_qa0Cr_n-t_xL6EAaXMj7PWUCrehiB6k7VY7_yDU3DvTPJvzoQaBmYSmoDset93c5w378VoQKFocO0ytHsGtKwQAUvwpyP5YyTfJqHJdPJnfNkeMRAhX6iDSJAqg0sE_JWZpSaJvE8GRS8wOgA/s1600/image.png" width="1280" height="720" />
-    </item>
-    <item>
-      <title>Beyond Human Reaction: How Autonomous AI Firewalls Neutralize Terabit DDoS Attacks in Nanoseconds</title>
-      <link>https://nilranbow.blogspot.com/2026/11/beyond-human-reaction-how-autonomous-ai.html</link>
-      <guid isPermaLink="true">https://nilranbow.blogspot.com/2026/11/beyond-human-reaction-how-autonomous-ai.html</guid>
-      <pubDate>Mon, 02 Nov 2026 08:00:00 +0000</pubDate>
-      <description><![CDATA[<p><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg-b2uS9UzGpX7nHZqeKY9lnY1g9u3XEzLlwCIa3_JUtTIi4hKRAodg0LwRYn46xYtRFr8gSUsZ_-euei4nSfPlCdvMjEkz2O0AkgEbEsuoTb_2nx4fmXDqY9WecY2QbSFaYAO2yuwfrYRAqM5lYVX3Th5wU3DbMveY6f7VZdI1fcpro9qSJaFOrNzMrg/s1600/ai-workforce-evolution-automation-vs-opportunity.png" alt="Beyond Human Reaction: How Autonomous AI Firewalls Neutralize Terabit DDoS Attacks in Nanoseconds" /></p><p>Special Report: In-depth investigation &amp; verified case study A 3.8 Terabit-per-second volumetric flood hits an enterprise edge infrastructure. Within 450 nanoseconds, the attack telemetry is decoded. Human Security Operations Center (SOC) analysts haven't even received the alert page. The attack is already neutralized. In an era where cyber ...</p>]]></description>
-      <content:encoded><![CDATA[<p><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg-b2uS9UzGpX7nHZqeKY9lnY1g9u3XEzLlwCIa3_JUtTIi4hKRAodg0LwRYn46xYtRFr8gSUsZ_-euei4nSfPlCdvMjEkz2O0AkgEbEsuoTb_2nx4fmXDqY9WecY2QbSFaYAO2yuwfrYRAqM5lYVX3Th5wU3DbMveY6f7VZdI1fcpro9qSJaFOrNzMrg/s1600/ai-workforce-evolution-automation-vs-opportunity.png" alt="Beyond Human Reaction: How Autonomous AI Firewalls Neutralize Terabit DDoS Attacks in Nanoseconds" /></p><p>Special Report: In-depth investigation &amp; verified case study A 3.8 Terabit-per-second volumetric flood hits an enterprise edge infrastructure. Within 450 nanoseconds, the attack telemetry is decoded. Human Security Operations Center (SOC) analysts haven't even received the alert page. The attack is already neutralized. In an era where cyber ...</p>]]></content:encoded>
-      <enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg-b2uS9UzGpX7nHZqeKY9lnY1g9u3XEzLlwCIa3_JUtTIi4hKRAodg0LwRYn46xYtRFr8gSUsZ_-euei4nSfPlCdvMjEkz2O0AkgEbEsuoTb_2nx4fmXDqY9WecY2QbSFaYAO2yuwfrYRAqM5lYVX3Th5wU3DbMveY6f7VZdI1fcpro9qSJaFOrNzMrg/s1600/ai-workforce-evolution-automation-vs-opportunity.png" type="image/png" length="150000" />
-      <media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg-b2uS9UzGpX7nHZqeKY9lnY1g9u3XEzLlwCIa3_JUtTIi4hKRAodg0LwRYn46xYtRFr8gSUsZ_-euei4nSfPlCdvMjEkz2O0AkgEbEsuoTb_2nx4fmXDqY9WecY2QbSFaYAO2yuwfrYRAqM5lYVX3Th5wU3DbMveY6f7VZdI1fcpro9qSJaFOrNzMrg/s1600/ai-workforce-evolution-automation-vs-opportunity.png" medium="image" type="image/png" width="1280" height="720">
-        <media:title>Beyond Human Reaction: How Autonomous AI Firewalls Neutralize Terabit DDoS Attacks in Nanoseconds</media:title>
-        <media:description>Special Report: In-depth investigation &amp;amp; verified case study A 3.8 Terabit-per-second volumetric flood hits an enterprise edge infrastructure. Within 450 nanoseconds, the attack telemetry is decoded. Human Security Operations Center (SOC) analysts haven't even received the alert page. The attack is already neutralized. In an era where cyber ...</media:description>
-      </media:content>
-      <media:thumbnail url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg-b2uS9UzGpX7nHZqeKY9lnY1g9u3XEzLlwCIa3_JUtTIi4hKRAodg0LwRYn46xYtRFr8gSUsZ_-euei4nSfPlCdvMjEkz2O0AkgEbEsuoTb_2nx4fmXDqY9WecY2QbSFaYAO2yuwfrYRAqM5lYVX3Th5wU3DbMveY6f7VZdI1fcpro9qSJaFOrNzMrg/s1600/ai-workforce-evolution-automation-vs-opportunity.png" width="1280" height="720" />
     </item>
   </channel>
 </rss>
