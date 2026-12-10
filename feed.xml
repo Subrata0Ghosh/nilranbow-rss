@@ -8,8 +8,22 @@
     <link>https://nilranbow.blogspot.com/</link>
     <description>Daily deep dives into the future of artificial intelligence, creative technology, and practical tools.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 09 Dec 2026 19:42:55 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 12:06:31 +0000</lastBuildDate>
     <atom:link href="https://nilranbow.blogspot.com/feeds/posts/default?alt=rss" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Unlocking Enterprise AI: How Python Tames 100+ PDFs into Pristine Markdown for RAG</title>
+      <link>https://nilranbow.blogspot.com/2026/12/unlocking-enterprise-ai-how-python.html</link>
+      <guid isPermaLink="true">https://nilranbow.blogspot.com/2026/12/unlocking-enterprise-ai-how-python.html</guid>
+      <pubDate>Wed, 09 Dec 2026 19:30:00 +0000</pubDate>
+      <description><![CDATA[<p><img src="https://subrata0ghosh.github.io/nilranbow-rss/images/topic_135_hero.png" alt="Unlocking Enterprise AI: How Python Tames 100+ PDFs into Pristine Markdown for RAG" /></p><p>Special Report: In-depth investigation &amp; verified case study The promise of enterprise AI hinges on data. Yet, a vast ocean of critical information remains trapped, opaque, within the ubiquitous PDF. For Large Language Models (LLMs) powering Retrieval Augmented Generation (RAG) pipelines, these documents are often a formidable barrier, not a...</p>]]></description>
+      <content:encoded><![CDATA[<p><img src="https://subrata0ghosh.github.io/nilranbow-rss/images/topic_135_hero.png" alt="Unlocking Enterprise AI: How Python Tames 100+ PDFs into Pristine Markdown for RAG" /></p><p>Special Report: In-depth investigation &amp; verified case study The promise of enterprise AI hinges on data. Yet, a vast ocean of critical information remains trapped, opaque, within the ubiquitous PDF. For Large Language Models (LLMs) powering Retrieval Augmented Generation (RAG) pipelines, these documents are often a formidable barrier, not a...</p>]]></content:encoded>
+      <enclosure url="https://subrata0ghosh.github.io/nilranbow-rss/images/topic_135_hero.png" type="image/png" length="150000" />
+      <media:content url="https://subrata0ghosh.github.io/nilranbow-rss/images/topic_135_hero.png" medium="image" type="image/png" width="1280" height="720">
+        <media:title>Unlocking Enterprise AI: How Python Tames 100+ PDFs into Pristine Markdown for RAG</media:title>
+        <media:description>Special Report: In-depth investigation &amp;amp; verified case study The promise of enterprise AI hinges on data. Yet, a vast ocean of critical information remains trapped, opaque, within the ubiquitous PDF. For Large Language Models (LLMs) powering Retrieval Augmented Generation (RAG) pipelines, these documents are often a formidable barrier, not a...</media:description>
+      </media:content>
+      <media:thumbnail url="https://subrata0ghosh.github.io/nilranbow-rss/images/topic_135_hero.png" width="1280" height="720" />
+    </item>
     <item>
       <title>Beat Dynamic Pricing: Build a Real-Time Automated Python Price Tracker with Email Alerts</title>
       <link>https://nilranbow.blogspot.com/2026/12/beat-dynamic-pricing-build-real-time.html</link>
@@ -1031,20 +1045,6 @@
         <media:description>Special Report: In-depth investigation &amp;amp; verified case study In 2023, crafting clever natural language prompts for Large Language Models (LLMs) could net a job offer exceeding $335,000 per year. By 2026, that same skill set is standard baseline literacy for junior developers—and automated by the system prompts of the models themselves. The t...</media:description>
       </media:content>
       <media:thumbnail url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg-b2uS9UzGpX7nHZqeKY9lnY1g9u3XEzLlwCIa3_JUtTIi4hKRAodg0LwRYn46xYtRFr8gSUsZ_-euei4nSfPlCdvMjEkz2O0AkgEbEsuoTb_2nx4fmXDqY9WecY2QbSFaYAO2yuwfrYRAqM5lYVX3Th5wU3DbMveY6f7VZdI1fcpro9qSJaFOrNzMrg/s1600/ai-workforce-evolution-automation-vs-opportunity.png" width="1280" height="720" />
-    </item>
-    <item>
-      <title>The Junior Developer Hiring Collapse: Why AI and Productivity Metrics are Stranding Fresh CS Grads</title>
-      <link>https://nilranbow.blogspot.com/2026/11/the-junior-developer-hiring-collapse.html</link>
-      <guid isPermaLink="true">https://nilranbow.blogspot.com/2026/11/the-junior-developer-hiring-collapse.html</guid>
-      <pubDate>Mon, 02 Nov 2026 18:30:00 +0000</pubDate>
-      <description><![CDATA[<p><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiZ5SwLYB0c2vayunhxdwgwIXwIqdmrJ_qa0Cr_n-t_xL6EAaXMj7PWUCrehiB6k7VY7_yDU3DvTPJvzoQaBmYSmoDset93c5w378VoQKFocO0ytHsGtKwQAUvwpyP5YyTfJqHJdPJnfNkeMRAhX6iDSJAqg0sE_JWZpSaJvE8GRS8wOgA/s1600/image.png" alt="The Junior Developer Hiring Collapse: Why AI and Productivity Metrics are Stranding Fresh CS Grads" /></p><p>Special Report: In-depth investigation &amp; verified case study Meta Title: Junior Developer Hiring Collapse: The AI Coding Crisis Meta Description: Tech companies are slashing junior developer roles as AI coding assistants make senior engineers 3x more productive. Discover the industry impact and solutions. URL Slug: junior-developer-hiring-co...</p>]]></description>
-      <content:encoded><![CDATA[<p><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiZ5SwLYB0c2vayunhxdwgwIXwIqdmrJ_qa0Cr_n-t_xL6EAaXMj7PWUCrehiB6k7VY7_yDU3DvTPJvzoQaBmYSmoDset93c5w378VoQKFocO0ytHsGtKwQAUvwpyP5YyTfJqHJdPJnfNkeMRAhX6iDSJAqg0sE_JWZpSaJvE8GRS8wOgA/s1600/image.png" alt="The Junior Developer Hiring Collapse: Why AI and Productivity Metrics are Stranding Fresh CS Grads" /></p><p>Special Report: In-depth investigation &amp; verified case study Meta Title: Junior Developer Hiring Collapse: The AI Coding Crisis Meta Description: Tech companies are slashing junior developer roles as AI coding assistants make senior engineers 3x more productive. Discover the industry impact and solutions. URL Slug: junior-developer-hiring-co...</p>]]></content:encoded>
-      <enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiZ5SwLYB0c2vayunhxdwgwIXwIqdmrJ_qa0Cr_n-t_xL6EAaXMj7PWUCrehiB6k7VY7_yDU3DvTPJvzoQaBmYSmoDset93c5w378VoQKFocO0ytHsGtKwQAUvwpyP5YyTfJqHJdPJnfNkeMRAhX6iDSJAqg0sE_JWZpSaJvE8GRS8wOgA/s1600/image.png" type="image/png" length="150000" />
-      <media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiZ5SwLYB0c2vayunhxdwgwIXwIqdmrJ_qa0Cr_n-t_xL6EAaXMj7PWUCrehiB6k7VY7_yDU3DvTPJvzoQaBmYSmoDset93c5w378VoQKFocO0ytHsGtKwQAUvwpyP5YyTfJqHJdPJnfNkeMRAhX6iDSJAqg0sE_JWZpSaJvE8GRS8wOgA/s1600/image.png" medium="image" type="image/png" width="1280" height="720">
-        <media:title>The Junior Developer Hiring Collapse: Why AI and Productivity Metrics are Stranding Fresh CS Grads</media:title>
-        <media:description>Special Report: In-depth investigation &amp;amp; verified case study Meta Title: Junior Developer Hiring Collapse: The AI Coding Crisis Meta Description: Tech companies are slashing junior developer roles as AI coding assistants make senior engineers 3x more productive. Discover the industry impact and solutions. URL Slug: junior-developer-hiring-co...</media:description>
-      </media:content>
-      <media:thumbnail url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiZ5SwLYB0c2vayunhxdwgwIXwIqdmrJ_qa0Cr_n-t_xL6EAaXMj7PWUCrehiB6k7VY7_yDU3DvTPJvzoQaBmYSmoDset93c5w378VoQKFocO0ytHsGtKwQAUvwpyP5YyTfJqHJdPJnfNkeMRAhX6iDSJAqg0sE_JWZpSaJvE8GRS8wOgA/s1600/image.png" width="1280" height="720" />
     </item>
   </channel>
 </rss>
