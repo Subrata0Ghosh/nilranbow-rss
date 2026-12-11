@@ -8,8 +8,22 @@
     <link>https://nilranbow.blogspot.com/</link>
     <description>Daily deep dives into the future of artificial intelligence, creative technology, and practical tools.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 12:06:31 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 08:44:51 +0000</lastBuildDate>
     <atom:link href="https://nilranbow.blogspot.com/feeds/posts/default?alt=rss" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Decode the Digital Pulse: Build a Real-Time Social Sentiment Analyzer with Python in 15 Minutes</title>
+      <link>https://nilranbow.blogspot.com/2026/12/decode-digital-pulse-build-real-time.html</link>
+      <guid isPermaLink="true">https://nilranbow.blogspot.com/2026/12/decode-digital-pulse-build-real-time.html</guid>
+      <pubDate>Thu, 10 Dec 2026 19:30:00 +0000</pubDate>
+      <description><![CDATA[<p><img src="https://subrata0ghosh.github.io/nilranbow-rss/images/topic_136_hero.png" alt="Decode the Digital Pulse: Build a Real-Time Social Sentiment Analyzer with Python in 15 Minutes" /></p><p>Special Report: In-depth investigation &amp; verified case study The digital world pulses with opinions. Every tweet, every Reddit comment, every online discussion holds a key to public sentiment. For developers, market analysts, and decision-makers, tapping into this collective consciousness in real-time is no longer a luxury—it's a strategic i...</p>]]></description>
+      <content:encoded><![CDATA[<p><img src="https://subrata0ghosh.github.io/nilranbow-rss/images/topic_136_hero.png" alt="Decode the Digital Pulse: Build a Real-Time Social Sentiment Analyzer with Python in 15 Minutes" /></p><p>Special Report: In-depth investigation &amp; verified case study The digital world pulses with opinions. Every tweet, every Reddit comment, every online discussion holds a key to public sentiment. For developers, market analysts, and decision-makers, tapping into this collective consciousness in real-time is no longer a luxury—it's a strategic i...</p>]]></content:encoded>
+      <enclosure url="https://subrata0ghosh.github.io/nilranbow-rss/images/topic_136_hero.png" type="image/png" length="150000" />
+      <media:content url="https://subrata0ghosh.github.io/nilranbow-rss/images/topic_136_hero.png" medium="image" type="image/png" width="1280" height="720">
+        <media:title>Decode the Digital Pulse: Build a Real-Time Social Sentiment Analyzer with Python in 15 Minutes</media:title>
+        <media:description>Special Report: In-depth investigation &amp;amp; verified case study The digital world pulses with opinions. Every tweet, every Reddit comment, every online discussion holds a key to public sentiment. For developers, market analysts, and decision-makers, tapping into this collective consciousness in real-time is no longer a luxury—it's a strategic i...</media:description>
+      </media:content>
+      <media:thumbnail url="https://subrata0ghosh.github.io/nilranbow-rss/images/topic_136_hero.png" width="1280" height="720" />
+    </item>
     <item>
       <title>Unlocking Enterprise AI: How Python Tames 100+ PDFs into Pristine Markdown for RAG</title>
       <link>https://nilranbow.blogspot.com/2026/12/unlocking-enterprise-ai-how-python.html</link>
