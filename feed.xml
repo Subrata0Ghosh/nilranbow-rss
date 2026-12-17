@@ -8,8 +8,22 @@
     <link>https://nilranbow.blogspot.com/</link>
     <description>Daily deep dives into the future of artificial intelligence, creative technology, and practical tools.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 20:36:44 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 03:55:59 +0000</lastBuildDate>
     <atom:link href="https://nilranbow.blogspot.com/feeds/posts/default?alt=rss" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Mastering Git: The Definitive Guide to Rebase vs. Merge for a Pristine History</title>
+      <link>https://nilranbow.blogspot.com/2026/12/mastering-git-definitive-guide-to.html</link>
+      <guid isPermaLink="true">https://nilranbow.blogspot.com/2026/12/mastering-git-definitive-guide-to.html</guid>
+      <pubDate>Wed, 16 Dec 2026 19:30:00 +0000</pubDate>
+      <description><![CDATA[<p><img src="https://subrata0ghosh.github.io/nilranbow-rss/images/topic_142_hero.png" alt="Mastering Git: The Definitive Guide to Rebase vs. Merge for a Pristine History" /></p><p>Special Report: In-depth investigation &amp; verified case study The Git repository is the heartbeat of modern software development. Yet, for many seasoned developers and newcomers alike, the nuances of git rebase versus git merge remain a source of anxiety, a cryptic challenge that can either streamline collaboration or plunge a project into a ...</p>]]></description>
+      <content:encoded><![CDATA[<p><img src="https://subrata0ghosh.github.io/nilranbow-rss/images/topic_142_hero.png" alt="Mastering Git: The Definitive Guide to Rebase vs. Merge for a Pristine History" /></p><p>Special Report: In-depth investigation &amp; verified case study The Git repository is the heartbeat of modern software development. Yet, for many seasoned developers and newcomers alike, the nuances of git rebase versus git merge remain a source of anxiety, a cryptic challenge that can either streamline collaboration or plunge a project into a ...</p>]]></content:encoded>
+      <enclosure url="https://subrata0ghosh.github.io/nilranbow-rss/images/topic_142_hero.png" type="image/png" length="150000" />
+      <media:content url="https://subrata0ghosh.github.io/nilranbow-rss/images/topic_142_hero.png" medium="image" type="image/png" width="1280" height="720">
+        <media:title>Mastering Git: The Definitive Guide to Rebase vs. Merge for a Pristine History</media:title>
+        <media:description>Special Report: In-depth investigation &amp;amp; verified case study The Git repository is the heartbeat of modern software development. Yet, for many seasoned developers and newcomers alike, the nuances of git rebase versus git merge remain a source of anxiety, a cryptic challenge that can either streamline collaboration or plunge a project into a ...</media:description>
+      </media:content>
+      <media:thumbnail url="https://subrata0ghosh.github.io/nilranbow-rss/images/topic_142_hero.png" width="1280" height="720" />
+    </item>
     <item>
       <title>GitHub's SSH Lockout: Unlocking Your Workflow from 'Permission Denied (publickey)'</title>
       <link>https://nilranbow.blogspot.com/2026/12/githubs-ssh-lockout-unlocking-your.html</link>
@@ -1073,20 +1087,6 @@
         <media:description>Special Report: In-depth investigation &amp;amp; verified case study The promise was simple: automate content, scale rapidly, and unlock passive income. For years, &amp;quot;faceless&amp;quot; YouTube and TikTok channels, driven by rudimentary AI tools and templated scripts, seemed to offer a golden ticket to digital fortune. But the gold rush is ending. Pl...</media:description>
       </media:content>
       <media:thumbnail url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg-b2uS9UzGpX7nHZqeKY9lnY1g9u3XEzLlwCIa3_JUtTIi4hKRAodg0LwRYn46xYtRFr8gSUsZ_-euei4nSfPlCdvMjEkz2O0AkgEbEsuoTb_2nx4fmXDqY9WecY2QbSFaYAO2yuwfrYRAqM5lYVX3Th5wU3DbMveY6f7VZdI1fcpro9qSJaFOrNzMrg/s1600/ai-workforce-evolution-automation-vs-opportunity.png" width="1280" height="720" />
-    </item>
-    <item>
-      <title>The Gigawatt Gamble: Why AI's Unquenchable Thirst is Forcing Tech Giants to Go Nuclear</title>
-      <link>https://nilranbow.blogspot.com/2026/11/one-bad-ai-prompt-exposed-95000_0281478383.html</link>
-      <guid isPermaLink="true">https://nilranbow.blogspot.com/2026/11/one-bad-ai-prompt-exposed-95000_0281478383.html</guid>
-      <pubDate>Tue, 03 Nov 2026 08:00:00 +0000</pubDate>
-      <description><![CDATA[<p><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiZ5SwLYB0c2vayunhxdwgwIXwIqdmrJ_qa0Cr_n-t_xL6EAaXMj7PWUCrehiB6k7VY7_yDU3DvTPJvzoQaBmYSmoDset93c5w378VoQKFocO0ytHsGtKwQAUvwpyP5YyTfJqHJdPJnfNkeMRAhX6iDSJAqg0sE_JWZpSaJvE8GRS8wOgA/s1600/image.png" alt="The Gigawatt Gamble: Why AI's Unquenchable Thirst is Forcing Tech Giants to Go Nuclear" /></p><p>Special Report: In-depth investigation &amp; verified case study The future of artificial intelligence is here, and it's hungry. Insatiably hungry. For power. As AI models grow exponentially in complexity and capability, so too does their demand for electricity – a demand so profound it's reshaping global energy strategies. Silicon Valley's tita...</p>]]></description>
-      <content:encoded><![CDATA[<p><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiZ5SwLYB0c2vayunhxdwgwIXwIqdmrJ_qa0Cr_n-t_xL6EAaXMj7PWUCrehiB6k7VY7_yDU3DvTPJvzoQaBmYSmoDset93c5w378VoQKFocO0ytHsGtKwQAUvwpyP5YyTfJqHJdPJnfNkeMRAhX6iDSJAqg0sE_JWZpSaJvE8GRS8wOgA/s1600/image.png" alt="The Gigawatt Gamble: Why AI's Unquenchable Thirst is Forcing Tech Giants to Go Nuclear" /></p><p>Special Report: In-depth investigation &amp; verified case study The future of artificial intelligence is here, and it's hungry. Insatiably hungry. For power. As AI models grow exponentially in complexity and capability, so too does their demand for electricity – a demand so profound it's reshaping global energy strategies. Silicon Valley's tita...</p>]]></content:encoded>
-      <enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiZ5SwLYB0c2vayunhxdwgwIXwIqdmrJ_qa0Cr_n-t_xL6EAaXMj7PWUCrehiB6k7VY7_yDU3DvTPJvzoQaBmYSmoDset93c5w378VoQKFocO0ytHsGtKwQAUvwpyP5YyTfJqHJdPJnfNkeMRAhX6iDSJAqg0sE_JWZpSaJvE8GRS8wOgA/s1600/image.png" type="image/png" length="150000" />
-      <media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiZ5SwLYB0c2vayunhxdwgwIXwIqdmrJ_qa0Cr_n-t_xL6EAaXMj7PWUCrehiB6k7VY7_yDU3DvTPJvzoQaBmYSmoDset93c5w378VoQKFocO0ytHsGtKwQAUvwpyP5YyTfJqHJdPJnfNkeMRAhX6iDSJAqg0sE_JWZpSaJvE8GRS8wOgA/s1600/image.png" medium="image" type="image/png" width="1280" height="720">
-        <media:title>The Gigawatt Gamble: Why AI's Unquenchable Thirst is Forcing Tech Giants to Go Nuclear</media:title>
-        <media:description>Special Report: In-depth investigation &amp;amp; verified case study The future of artificial intelligence is here, and it's hungry. Insatiably hungry. For power. As AI models grow exponentially in complexity and capability, so too does their demand for electricity – a demand so profound it's reshaping global energy strategies. Silicon Valley's tita...</media:description>
-      </media:content>
-      <media:thumbnail url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiZ5SwLYB0c2vayunhxdwgwIXwIqdmrJ_qa0Cr_n-t_xL6EAaXMj7PWUCrehiB6k7VY7_yDU3DvTPJvzoQaBmYSmoDset93c5w378VoQKFocO0ytHsGtKwQAUvwpyP5YyTfJqHJdPJnfNkeMRAhX6iDSJAqg0sE_JWZpSaJvE8GRS8wOgA/s1600/image.png" width="1280" height="720" />
     </item>
   </channel>
 </rss>
