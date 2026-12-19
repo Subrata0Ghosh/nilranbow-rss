@@ -8,8 +8,22 @@
     <link>https://nilranbow.blogspot.com/</link>
     <description>Daily deep dives into the future of artificial intelligence, creative technology, and practical tools.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 19 Dec 2026 03:08:47 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 11:14:24 +0000</lastBuildDate>
     <atom:link href="https://nilranbow.blogspot.com/feeds/posts/default?alt=rss" rel="self" type="application/rss+xml" />
+    <item>
+      <title>The CORS Catastrophe: Unblocking Your React Frontend from FastAPI's Grip</title>
+      <link>https://nilranbow.blogspot.com/2026/12/the-cors-catastrophe-unblocking-your.html</link>
+      <guid isPermaLink="true">https://nilranbow.blogspot.com/2026/12/the-cors-catastrophe-unblocking-your.html</guid>
+      <pubDate>Fri, 18 Dec 2026 19:30:00 +0000</pubDate>
+      <description><![CDATA[<p><img src="https://subrata0ghosh.github.io/nilranbow-rss/images/topic_144_hero.png" alt="The CORS Catastrophe: Unblocking Your React Frontend from FastAPI's Grip" /></p><p>Special Report: In-depth investigation &amp; verified case study It strikes without warning. A cryptic browser console error. Your meticulously crafted React frontend, paralyzed. The culprit? CORS Policy: No Access-Control-Allow-Origin . For web developers, it's the universal nightmare, a digital roadblock that halts progress and sparks frantic ...</p>]]></description>
+      <content:encoded><![CDATA[<p><img src="https://subrata0ghosh.github.io/nilranbow-rss/images/topic_144_hero.png" alt="The CORS Catastrophe: Unblocking Your React Frontend from FastAPI's Grip" /></p><p>Special Report: In-depth investigation &amp; verified case study It strikes without warning. A cryptic browser console error. Your meticulously crafted React frontend, paralyzed. The culprit? CORS Policy: No Access-Control-Allow-Origin . For web developers, it's the universal nightmare, a digital roadblock that halts progress and sparks frantic ...</p>]]></content:encoded>
+      <enclosure url="https://subrata0ghosh.github.io/nilranbow-rss/images/topic_144_hero.png" type="image/png" length="150000" />
+      <media:content url="https://subrata0ghosh.github.io/nilranbow-rss/images/topic_144_hero.png" medium="image" type="image/png" width="1280" height="720">
+        <media:title>The CORS Catastrophe: Unblocking Your React Frontend from FastAPI's Grip</media:title>
+        <media:description>Special Report: In-depth investigation &amp;amp; verified case study It strikes without warning. A cryptic browser console error. Your meticulously crafted React frontend, paralyzed. The culprit? CORS Policy: No Access-Control-Allow-Origin . For web developers, it's the universal nightmare, a digital roadblock that halts progress and sparks frantic ...</media:description>
+      </media:content>
+      <media:thumbnail url="https://subrata0ghosh.github.io/nilranbow-rss/images/topic_144_hero.png" width="1280" height="720" />
+    </item>
     <item>
       <title>Git's Panic Button: Undoing a Commit Without Losing a Single Line of Code</title>
       <link>https://nilranbow.blogspot.com/2026/12/gits-panic-button-undoing-commit.html</link>
