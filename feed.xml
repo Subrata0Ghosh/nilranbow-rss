@@ -8,8 +8,22 @@
     <link>https://nilranbow.blogspot.com/</link>
     <description>Daily deep dives into the future of artificial intelligence, creative technology, and practical tools.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 20 Dec 2026 02:52:29 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 11:24:09 +0000</lastBuildDate>
     <atom:link href="https://nilranbow.blogspot.com/feeds/posts/default?alt=rss" rel="self" type="application/rss+xml" />
+    <item>
+      <title>The Print() Statement Graveyard: Master VS Code Python Debugging Like a Senior Developer</title>
+      <link>https://nilranbow.blogspot.com/2026/12/the-print-statement-graveyard-master-vs.html</link>
+      <guid isPermaLink="true">https://nilranbow.blogspot.com/2026/12/the-print-statement-graveyard-master-vs.html</guid>
+      <pubDate>Sat, 19 Dec 2026 19:30:00 +0000</pubDate>
+      <description><![CDATA[<p><img src="https://subrata0ghosh.github.io/nilranbow-rss/images/topic_145_hero.png" alt="The Print() Statement Graveyard: Master VS Code Python Debugging Like a Senior Developer" /></p><p>Special Report: In-depth investigation &amp; verified case study For too long, a silent epidemic has plagued Python developers: the ritualistic scattering of print() statements throughout their codebases. A digital breadcrumb trail of desperate guesses, leading not to clarity, but to cluttered consoles and wasted hours. This isn't debugging; it'...</p>]]></description>
+      <content:encoded><![CDATA[<p><img src="https://subrata0ghosh.github.io/nilranbow-rss/images/topic_145_hero.png" alt="The Print() Statement Graveyard: Master VS Code Python Debugging Like a Senior Developer" /></p><p>Special Report: In-depth investigation &amp; verified case study For too long, a silent epidemic has plagued Python developers: the ritualistic scattering of print() statements throughout their codebases. A digital breadcrumb trail of desperate guesses, leading not to clarity, but to cluttered consoles and wasted hours. This isn't debugging; it'...</p>]]></content:encoded>
+      <enclosure url="https://subrata0ghosh.github.io/nilranbow-rss/images/topic_145_hero.png" type="image/png" length="150000" />
+      <media:content url="https://subrata0ghosh.github.io/nilranbow-rss/images/topic_145_hero.png" medium="image" type="image/png" width="1280" height="720">
+        <media:title>The Print() Statement Graveyard: Master VS Code Python Debugging Like a Senior Developer</media:title>
+        <media:description>Special Report: In-depth investigation &amp;amp; verified case study For too long, a silent epidemic has plagued Python developers: the ritualistic scattering of print() statements throughout their codebases. A digital breadcrumb trail of desperate guesses, leading not to clarity, but to cluttered consoles and wasted hours. This isn't debugging; it'...</media:description>
+      </media:content>
+      <media:thumbnail url="https://subrata0ghosh.github.io/nilranbow-rss/images/topic_145_hero.png" width="1280" height="720" />
+    </item>
     <item>
       <title>The CORS Catastrophe: Unblocking Your React Frontend from FastAPI's Grip</title>
       <link>https://nilranbow.blogspot.com/2026/12/the-cors-catastrophe-unblocking-your.html</link>
